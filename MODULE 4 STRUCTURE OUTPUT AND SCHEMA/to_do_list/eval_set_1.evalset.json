@@ -1,0 +1,262 @@
+{
+  "eval_set_id": "eval_set_1",
+  "name": "eval_set_1",
+  "eval_cases": [
+    {
+      "eval_id": "USA",
+      "conversation": [
+        {
+          "invocation_id": "e-68a22fce-8284-4dab-bbd4-3a3b0d092dca",
+          "user_content": {
+            "parts": [
+              {
+                "text": "hi"
+              }
+            ],
+            "role": "user"
+          },
+          "final_response": {
+            "parts": [
+              {
+                "text": "{\"capital\": \"N/A\"}"
+              },
+              {
+                "text": "",
+                "thought_signature": "EnEKbwERTTIPwT_Jxxl0UyFaGA1FoHxCl_vC0HW4hdYXN4mjmoXuup8INxJfhnEUCibMuUqreLZkQWj8CFp1nIBFfcaLFx70XKc5mlycaSNsWGaWmIJjvmRS_k8Ol6f5-nrNktZ6JwzDNkvOd3GNKL8VtQ=="
+              }
+            ],
+            "role": "model"
+          },
+          "intermediate_data": {},
+          "creation_timestamp": 1788080739.6415792
+        },
+        {
+          "invocation_id": "e-850c9480-bf7e-4350-a76f-fd43355d4122",
+          "user_content": {
+            "parts": [
+              {
+                "text": "India"
+              }
+            ],
+            "role": "user"
+          },
+          "final_response": {
+            "parts": [
+              {
+                "text": "{\"capital\": \"New Delhi\"}"
+              },
+              {
+                "text": "",
+                "thought_signature": "EnEKbwERTTIPlfFXPKpwMAssWkTvyyYXQRyxi0nT4PTW9c_rxLLKwP0yg0a_kpCzuveFha3EnbvoF1wzNiPsIEPqL5gV8BNjfmZ3un1bwe5W38ko3YwolmrXlkgk9ZqN0SRy1iF0y03ub-c7RRCHuhKr7Q=="
+              }
+            ],
+            "role": "model"
+          },
+          "intermediate_data": {},
+          "creation_timestamp": 1788080757.7559595
+        },
+        {
+          "invocation_id": "e-0273fb9a-611d-4532-947c-8e330de64432",
+          "user_content": {
+            "parts": [
+              {
+                "text": "USA"
+              }
+            ],
+            "role": "user"
+          },
+          "final_response": {
+            "parts": [
+              {
+                "text": "{\"capital\": \"Washington, D.C.\"}"
+              },
+              {
+                "text": "",
+                "thought_signature": "EnEKbwERTTIP_7UJXbtVLl8_tLy5-_H_sXDyw4WMlLirdv9o-ZLIEqGx_d1mIeZCX-7MO2NpR6He1fq6kxnnWuUGgwZsLp_FVqQsO6wPRkl8YAdQNly5ZsezAxRsg1DFVpsZbSJ5T5v4LYO_C1vPBgdK5g=="
+              }
+            ],
+            "role": "model"
+          },
+          "intermediate_data": {},
+          "creation_timestamp": 1788080763.5965247
+        }
+      ],
+      "session_input": {
+        "app_name": "structure_output",
+        "user_id": "user"
+      },
+      "creation_timestamp": 1788080842.6724455
+    },
+    {
+      "eval_id": "INDIA",
+      "conversation": [
+        {
+          "invocation_id": "e-68a22fce-8284-4dab-bbd4-3a3b0d092dca",
+          "user_content": {
+            "parts": [
+              {
+                "text": "hi"
+              }
+            ],
+            "role": "user"
+          },
+          "final_response": {
+            "parts": [
+              {
+                "text": "{\"capital\": \"N/A\"}"
+              },
+              {
+                "text": "",
+                "thought_signature": "EnEKbwERTTIPwT_Jxxl0UyFaGA1FoHxCl_vC0HW4hdYXN4mjmoXuup8INxJfhnEUCibMuUqreLZkQWj8CFp1nIBFfcaLFx70XKc5mlycaSNsWGaWmIJjvmRS_k8Ol6f5-nrNktZ6JwzDNkvOd3GNKL8VtQ=="
+              }
+            ],
+            "role": "model"
+          },
+          "intermediate_data": {},
+          "creation_timestamp": 1788080739.6415792
+        },
+        {
+          "invocation_id": "e-850c9480-bf7e-4350-a76f-fd43355d4122",
+          "user_content": {
+            "parts": [
+              {
+                "text": "India"
+              }
+            ],
+            "role": "user"
+          },
+          "final_response": {
+            "parts": [
+              {
+                "text": "{\"capital\": \"New Delhi\"}"
+              },
+              {
+                "text": "",
+                "thought_signature": "EnEKbwERTTIPlfFXPKpwMAssWkTvyyYXQRyxi0nT4PTW9c_rxLLKwP0yg0a_kpCzuveFha3EnbvoF1wzNiPsIEPqL5gV8BNjfmZ3un1bwe5W38ko3YwolmrXlkgk9ZqN0SRy1iF0y03ub-c7RRCHuhKr7Q=="
+              }
+            ],
+            "role": "model"
+          },
+          "intermediate_data": {},
+          "creation_timestamp": 1788080757.7559595
+        },
+        {
+          "invocation_id": "e-0273fb9a-611d-4532-947c-8e330de64432",
+          "user_content": {
+            "parts": [
+              {
+                "text": "USA"
+              }
+            ],
+            "role": "user"
+          },
+          "final_response": {
+            "parts": [
+              {
+                "text": "{\"capital\": \"Washington, D.C.\"}"
+              },
+              {
+                "text": "",
+                "thought_signature": "EnEKbwERTTIP_7UJXbtVLl8_tLy5-_H_sXDyw4WMlLirdv9o-ZLIEqGx_d1mIeZCX-7MO2NpR6He1fq6kxnnWuUGgwZsLp_FVqQsO6wPRkl8YAdQNly5ZsezAxRsg1DFVpsZbSJ5T5v4LYO_C1vPBgdK5g=="
+              }
+            ],
+            "role": "model"
+          },
+          "intermediate_data": {},
+          "creation_timestamp": 1788080763.5965247
+        }
+      ],
+      "session_input": {
+        "app_name": "structure_output",
+        "user_id": "user"
+      },
+      "creation_timestamp": 1788080850.63616
+    },
+    {
+      "eval_id": "KENYA",
+      "conversation": [
+        {
+          "invocation_id": "e-68a22fce-8284-4dab-bbd4-3a3b0d092dca",
+          "user_content": {
+            "parts": [
+              {
+                "text": "hi"
+              }
+            ],
+            "role": "user"
+          },
+          "final_response": {
+            "parts": [
+              {
+                "text": "{\"capital\": \"N/A\"}"
+              },
+              {
+                "text": "",
+                "thought_signature": "EnEKbwERTTIPwT_Jxxl0UyFaGA1FoHxCl_vC0HW4hdYXN4mjmoXuup8INxJfhnEUCibMuUqreLZkQWj8CFp1nIBFfcaLFx70XKc5mlycaSNsWGaWmIJjvmRS_k8Ol6f5-nrNktZ6JwzDNkvOd3GNKL8VtQ=="
+              }
+            ],
+            "role": "model"
+          },
+          "intermediate_data": {},
+          "creation_timestamp": 1788080739.6415792
+        },
+        {
+          "invocation_id": "e-850c9480-bf7e-4350-a76f-fd43355d4122",
+          "user_content": {
+            "parts": [
+              {
+                "text": "India"
+              }
+            ],
+            "role": "user"
+          },
+          "final_response": {
+            "parts": [
+              {
+                "text": "{\"capital\": \"New Delhi\"}"
+              },
+              {
+                "text": "",
+                "thought_signature": "EnEKbwERTTIPlfFXPKpwMAssWkTvyyYXQRyxi0nT4PTW9c_rxLLKwP0yg0a_kpCzuveFha3EnbvoF1wzNiPsIEPqL5gV8BNjfmZ3un1bwe5W38ko3YwolmrXlkgk9ZqN0SRy1iF0y03ub-c7RRCHuhKr7Q=="
+              }
+            ],
+            "role": "model"
+          },
+          "intermediate_data": {},
+          "creation_timestamp": 1788080757.7559595
+        },
+        {
+          "invocation_id": "e-0273fb9a-611d-4532-947c-8e330de64432",
+          "user_content": {
+            "parts": [
+              {
+                "text": "USA"
+              }
+            ],
+            "role": "user"
+          },
+          "final_response": {
+            "parts": [
+              {
+                "text": "{\"capital\": \"Washington, D.C.\"}"
+              },
+              {
+                "text": "",
+                "thought_signature": "EnEKbwERTTIP_7UJXbtVLl8_tLy5-_H_sXDyw4WMlLirdv9o-ZLIEqGx_d1mIeZCX-7MO2NpR6He1fq6kxnnWuUGgwZsLp_FVqQsO6wPRkl8YAdQNly5ZsezAxRsg1DFVpsZbSJ5T5v4LYO_C1vPBgdK5g=="
+              }
+            ],
+            "role": "model"
+          },
+          "intermediate_data": {},
+          "creation_timestamp": 1788080763.5965247
+        }
+      ],
+      "session_input": {
+        "app_name": "structure_output",
+        "user_id": "user"
+      },
+      "creation_timestamp": 1788080856.9466422
+    }
+  ],
+  "creation_timestamp": 1788080824.9924414
+}
