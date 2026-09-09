@@ -1,0 +1,6 @@
+2026-09-04 12:23:08,262 - DEBUG - [server.py:162] - Initializing server 'multi-tool-calculator'
+2026-09-04 12:23:08,263 - DEBUG - [server.py:445] - Registering handler for ListToolsRequest
+2026-09-04 12:23:08,263 - DEBUG - [server.py:525] - Registering handler for CallToolRequest
+2026-09-04 12:23:08,263 - INFO - [server.py:149] - MCP Calculator Server launching...
+2026-09-04 12:23:08,263 - DEBUG - [proactor_events.py:630] - Using proactor: IocpProactor
+2026-09-04 12:23:08,270 - INFO - [server.py:134] - Starting MCP server via stdio
